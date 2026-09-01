@@ -21,7 +21,7 @@ Para esta fase se realizó una encuesta con el objetivo de analizar el capital S
 - ¿Con qué género te identificas? 
   - [ ] Femenino (o Mujer) 
   - [ ] Masculino (o Hombre) 
-  - [ ]No binario
+  - [ ] No binario
   - [ ] Prefiero no decirlo (o No responder)
   - [ ] Otro (con un espacio para especificar) 
 
