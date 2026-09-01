@@ -13,4 +13,196 @@ Para esta primera fase, nos concentramos en el proceso de empatizar y validar la
 # 1. Definición del problema
 # 2. Registro fotográfico
 # 3. Encuesta
+Para esta fase se realizó una encuesta con el objetivo de analizar el capital Social y las Redes de Apoyo en Uniandes. Las preguntas se dividieron en cuatro secciones: 1, 2, 3, y 4. 
+
+## Caracterización: 
+- ¿De dónde eres? 
+- ¿Cuántos años tienes? 
+- ¿Con qué género te identificas? 
+  - [ ] Femenino (o Mujer) 
+  - [ ] Masculino (o Hombre) 
+  - [ ]No binario
+  - [ ] Prefiero no decirlo (o No responder)
+  - [ ] Otro (con un espacio para especificar) 
+
+
+
+¿Cuál tu afiliación a la universidad? 
+
+Estudiante  
+
+De que carrera 
+
+Profesor 
+
+De que facultad 
+
+Administrativo 
+
+De que unidad 
+
+Servicios 
+
+Mantenimiento 
+
+Limpieza 
+
+Alimentación 
+
+Laboratorios y Talleres. 
+
+¿Con quién vives? 
+
+Padres (o guardian) 
+
+Hijos 
+
+Hermanos 
+
+Abuelos 
+
+Otra familia extendida (tíos, primos, etc.). 
+
+Mascotas 
+
+¿Cuánto tiempo libre sueles tener a la semana? 
+
+¿Cómo pides ayuda? 
+
+¿Sueles pedir ayuda a otras personas? 
+
+Siempre 
+
+Frecuentemente 
+
+Ocasionalmente 
+
+Nunca 
+
+Tipos de Ayuda 
+
+Académica 
+
+Emocional 
+
+Trabajo  
+
+Técnica (apoyo con habilidades o conocimientos específicos) 
+
+Hogareña 
+
+Otra (dejar abierto) 
+
+¿Por qué canales sueles pedir ayuda? 
+
+Voz a voz 
+
+Whatsapp 
+
+Redes Sociales 
+
+Instagram 
+
+Facebook 
+
+Snapchat 
+
+Linkedin 
+
+Otras (decir cuales) 
+
+Servicios de apoyo universitario (cuales) 
+
+Entidades o Fundaciones externas (decir cuales) 
+
+¿Quiénes hacen parte de tu red de apoyo? (Una red de apoyo es conjunto de relaciones, personas, grupos o instituciones que te brindan soporte emocional, material, físico o social) 
+
+Familia 
+
+Amigos 
+
+Uniandinos 
+
+No uniandinos 
+
+Compañeros de trabajo 
+
+Uniandinos 
+
+No uniandinos 
+
+Grupos u organizaciones (especificar cuales) 
+
+Otros (especificar cuales) 
+
+¿Cómo ofreces ayuda? 
+
+¿Sueles ofrecer ayuda a otras personas? 
+
+Siempre 
+
+Frecuentemente 
+
+Ocasionalmente 
+
+Nunca 
+
+Tipos de Ayuda 
+
+Académica 
+
+Emocional 
+
+Trabajo  
+
+Técnica (apoyo con habilidades o conocimientos específicos) 
+
+Hogareña 
+
+Otra (dejar abierto) 
+
+¿Por qué canales sueles ofrecer ayuda? 
+
+Voz a voz 
+
+Whatsapp 
+
+Redes Sociales 
+
+Instagram 
+
+Facebook 
+
+Snapchat 
+
+Linkedin 
+
+Otras (decir cuales) 
+
+Servicios de apoyo universitario (cuales) 
+
+Entidades o Fundaciones externas (cuales) 
+
+¿A quiénes sueles ofrecerles ayuda? 
+
+Familia 
+
+Amigos 
+
+Uniandinos 
+
+No uniandinos 
+
+Compañeros de trabajo 
+
+Uniandinos 
+
+No uniandinos 
+
+Grupos u organizaciones (especificar cuales) 
+
+Otros (especificar cuales) 
+
+¿Te interesaría ayudarnos con una entrevista personal sobre este tema? (Dejar correo si sí)
+
 # 4. Entrevistas
