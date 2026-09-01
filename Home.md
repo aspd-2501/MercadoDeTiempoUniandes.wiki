@@ -1,1 +1,2 @@
-Welcome to the MercadoDeTiempoUniandes wiki!
+Para este proyecto se van a desarrollar seis fases: 
+- 
