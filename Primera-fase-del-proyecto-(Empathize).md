@@ -69,7 +69,7 @@ Las preguntas se dividieron en cinco secciones: caracterización, ¿Cómo pides 
   - [ ] Otro (con un espacio para especificar)
 - ¿Cuánto tiempo libre sueles tener a la semana? (Reponde en terminos de horas)
 
-##¿Cómo pides ayuda? 
+## ¿Cómo pides ayuda? 
 - ¿Sueles pedir ayuda a otras personas? 
   - [ ] Siempre 
   - [ ] Frecuentemente 
