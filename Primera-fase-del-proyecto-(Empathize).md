@@ -27,190 +27,121 @@ Las preguntas se dividieron en cinco secciones: caracterización, ¿Cómo pides 
 - ¿Cuál es tu ciudad de nacimiento?
 - ¿Cuál es tu ciudad de residencia? 
 - ¿Cuántos años tienes? 
+  - [ ] Menor de edad
+  - [ ] 18-24
+  - [ ] 25-30
+  - [ ] 31-40
+  - [ ] 41-50
+  - [ ] 51-60
+  - [ ] Más de 60
 - ¿Con qué género te identificas? 
-  - [ ] Femenino (o Mujer) 
-  - [ ] Masculino (o Hombre) 
+  - [ ] Femenino 
+  - [ ] Masculino
   - [ ] No binario
-  - [ ] Prefiero no decirlo (o No responder)
+  - [ ] Prefiero no decirlo
   - [ ] Otro (con un espacio para especificar) 
-
-
-
-¿Cuál tu afiliación a la universidad? 
-
-Estudiante  
-
-De que carrera 
-
-Profesor 
-
-De que facultad 
-
-Administrativo 
-
-De que unidad 
-
-Servicios 
-
-Mantenimiento 
-
-Limpieza 
-
-Alimentación 
-
-Laboratorios y Talleres. 
-
-¿Con quién vives? 
-
-Padres (o guardian) 
-
-Hijos 
-
-Hermanos 
-
-Abuelos 
-
-Otra familia extendida (tíos, primos, etc.). 
-
-Mascotas 
-
-¿Cuánto tiempo libre sueles tener a la semana? 
-
-¿Cómo pides ayuda? 
-
-¿Sueles pedir ayuda a otras personas? 
-
-Siempre 
-
-Frecuentemente 
-
-Ocasionalmente 
-
-Nunca 
-
-Tipos de Ayuda 
-
-Académica 
-
-Emocional 
-
-Trabajo  
-
-Técnica (apoyo con habilidades o conocimientos específicos) 
-
-Hogareña 
-
-Otra (dejar abierto) 
-
-¿Por qué canales sueles pedir ayuda? 
-
-Voz a voz 
-
-Whatsapp 
-
-Redes Sociales 
-
-Instagram 
-
-Facebook 
-
-Snapchat 
-
-Linkedin 
-
-Otras (decir cuales) 
-
-Servicios de apoyo universitario (cuales) 
-
-Entidades o Fundaciones externas (decir cuales) 
-
-¿Quiénes hacen parte de tu red de apoyo? (Una red de apoyo es conjunto de relaciones, personas, grupos o instituciones que te brindan soporte emocional, material, físico o social) 
-
-Familia 
-
-Amigos 
-
-Uniandinos 
-
-No uniandinos 
-
-Compañeros de trabajo 
-
-Uniandinos 
-
-No uniandinos 
-
-Grupos u organizaciones (especificar cuales) 
-
-Otros (especificar cuales) 
-
-¿Cómo ofreces ayuda? 
-
-¿Sueles ofrecer ayuda a otras personas? 
-
-Siempre 
-
-Frecuentemente 
-
-Ocasionalmente 
-
-Nunca 
-
-Tipos de Ayuda 
-
-Académica 
-
-Emocional 
-
-Trabajo  
-
-Técnica (apoyo con habilidades o conocimientos específicos) 
-
-Hogareña 
-
-Otra (dejar abierto) 
-
-¿Por qué canales sueles ofrecer ayuda? 
-
-Voz a voz 
-
-Whatsapp 
-
-Redes Sociales 
-
-Instagram 
-
-Facebook 
-
-Snapchat 
-
-Linkedin 
-
-Otras (decir cuales) 
-
-Servicios de apoyo universitario (cuales) 
-
-Entidades o Fundaciones externas (cuales) 
-
-¿A quiénes sueles ofrecerles ayuda? 
-
-Familia 
-
-Amigos 
-
-Uniandinos 
-
-No uniandinos 
-
-Compañeros de trabajo 
-
-Uniandinos 
-
-No uniandinos 
-
-Grupos u organizaciones (especificar cuales) 
-
-Otros (especificar cuales) 
+- ¿Cuál tu afiliación a la universidad? 
+  - [ ] Estudiante de pregrado
+    - ¿A qué carrera/s perteneces?
+  - [ ] Estudiante de posgrado
+    - ¿De qué facultad?
+  - [ ] Profesor
+    - ¿De qué facultad?
+  - [ ] Administrativo
+    - ¿A qué unidad perteneces?
+  - [ ] Servicios
+    - ¿Qué tipo de servicio?
+        - [ ] Mantenimiento 
+        - [ ] Limpieza
+        - [ ] Alimentación
+        - [ ] Laboratorios y/o talleres
+        - [ ] Seguridad
+        - [ ] Otro (con un espacio para especificar) 
+- ¿Con quién vives? 
+  - [ ] Solo/a
+  - [ ] Padre, madre o guardian
+  - [ ] Pareja
+  - [ ] Hijos 
+  - [ ] Hermanos 
+  - [ ] Abuelos 
+  - [ ] Otra familia extendida 
+  - [ ] Mascotas 
+  - [ ] Otro (con un espacio para especificar)
+- ¿Cuánto tiempo libre sueles tener a la semana? (Reponde en terminos de horas)
+
+##¿Cómo pides ayuda? 
+- ¿Sueles pedir ayuda a otras personas? 
+  - [ ] Siempre 
+  - [ ] Frecuentemente 
+  - [ ] Ocasionalmente 
+  - [ ] Nunca 
+- ¿Qué tipos de ayuda has pedido?
+  - [ ] Académica 
+  - [ ] Emocional 
+  - [ ] Para trabajos
+  - [ ] Técnica (apoyo con habilidades o conocimientos específicos) 
+  - [ ] Hogareña 
+  - [ ] Otro (con un espacio para especificar)
+- ¿Por qué canales sueles pedir ayuda? 
+  - [ ] Voz a voz 
+  - [ ] Grupos de Whatsapp 
+  - [ ] Redes Sociales 
+    - [ ] Instagram 
+    - [ ] Facebook 
+    - [ ] Snapchat 
+    - [ ] Linkedin 
+    - [ ] Twitter
+    - [ ] Otras (decir cuales) 
+  - [ ] Servicios de apoyo universitario
+    - Si seleccionaste servicios de apoyo universitario, por favor especifica cuáles
+  - [ ] Entidades o Fundaciones externas 
+    - Si seleccionaste entidades o fundaciones externas, por favor especifica cuáles
+- ¿Quiénes hacen parte de tu red de apoyo? (Una red de apoyo es conjunto de relaciones, personas, grupos o instituciones que te brindan soporte emocional, material, físico o social) 
+  - [ ] Familia 
+  - [ ] Amigos uniandinos
+  - [ ] Amigos no uniandinos 
+  - [ ] Compañeros de trabajo uniandinos 
+  - [ ] Compañeros no uniandinos 
+  - [ ] Grupos u organizaciones
+    - [ ] Si seleccionaste Grupos u organizaciones, por favor especifica cuáles
+  - [ ] Otros (especificar cuales) 
+
+## ¿Cómo ofreces ayuda? 
+- ¿Has ofrecido ayuda no remunerada a otras personas?
+  - [ ] Siempre 
+  - [ ] Frecuentemente 
+  - [ ] Ocasionalmente 
+  - [ ] Nunca 
+- ¿Qué tipos de ayuda has ofrecido?
+  - [ ] Académica 
+  - [ ] Emocional 
+  - [ ] Para trabajos
+  - [ ] Técnica (apoyo con habilidades o conocimientos específicos) 
+  - [ ] Hogareña 
+  - [ ] Otro (con un espacio para especificar)
+- ¿Por qué canales sueles ofrecer ayuda? 
+  - [ ] Voz a voz 
+  - [ ] Grupos de Whatsapp 
+  - [ ] Redes Sociales 
+    - [ ] Instagram 
+    - [ ] Facebook 
+    - [ ] Snapchat 
+    - [ ] Linkedin 
+    - [ ] Twitter
+    - [ ] Otras (decir cuales) 
+  - [ ] Servicios de apoyo universitario
+    - Si seleccionaste servicios de apoyo universitario, por favor especifica cuáles
+  - [ ] Entidades o Fundaciones externas 
+    - Si seleccionaste entidades o fundaciones externas, por favor especifica cuáles
+- ¿A quiénes sueles ofrecerles o has ofrecido ayuda?
+  - [ ] Familia 
+  - [ ] Amigos uniandinos
+  - [ ] Amigos no uniandinos 
+  - [ ] Compañeros de trabajo uniandinos 
+  - [ ] Compañeros no uniandinos 
+  - [ ] Grupos u organizaciones
+    - [ ] Si seleccionaste Grupos u organizaciones, por favor especifica cuáles
+  - [ ] Otros (especificar cuales) 
 
 ¿Te interesaría ayudarnos con una entrevista personal sobre este tema? (Dejar correo si sí)
 
