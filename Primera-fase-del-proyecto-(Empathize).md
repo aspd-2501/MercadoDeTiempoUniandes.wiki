@@ -143,6 +143,8 @@ Las preguntas se dividieron en cinco secciones: caracterización, ¿Cómo pides 
     - [ ] Si seleccionaste Grupos u organizaciones, por favor especifica cuáles
   - [ ] Otros (especificar cuales) 
 
+## Preguntas adicionales 
 ¿Te interesaría ayudarnos con una entrevista personal sobre este tema? (Dejar correo si sí)
 
+## Conocimiento e interés sobre los bancos de tiempo
 # 4. Entrevistas
