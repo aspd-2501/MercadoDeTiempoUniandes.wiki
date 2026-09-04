@@ -3,14 +3,14 @@ Para esta segunda fase, nos concentramos en el proceso de definir y concretar lo
 
 # Table of Contents
 
-- [1. Insights y conclusiones]()
-- [2. Empathy maps]()
-  - [Juan]()
-  - [Sofía](url)
-- [3. Personas]()
-  - [Juan]()
+- [1. Insights y conclusiones](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#insights-y-conclusiones)
+- [2. Empathy maps](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
+  - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#juan)
+  - [Sofía](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#sof%C3%ADa)
+- [3. Personas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#personas)
+  - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#juan-1)
   - [Sofía](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#sof%C3%ADa-1)
-- [4. Historias de usuario]()
+- [4. Historias de usuario](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#historias-de-usuario)
 
 
 # Insights y conclusiones
