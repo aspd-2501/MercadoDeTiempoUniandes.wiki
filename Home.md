@@ -2,7 +2,7 @@ Para este proyecto se van a desarrollar seis fases:
 - Primera fase:
   - [Página primera fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-(Empathize))
 - Segunda fase:
-  - [Página segunda fase]()
+  - [Página segunda fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define))
 - Tercera fase:
   - [Página tercera fase]()
 - Cuarta fase:
