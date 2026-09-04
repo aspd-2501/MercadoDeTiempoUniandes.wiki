@@ -3,19 +3,15 @@ Para esta segunda fase, nos concentramos en el proceso de definir y concretar lo
 
 # Table of Contents
 
-- [1. Insights y conclusiones](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#insights-y-conclusiones)
-- [2. Investigación de aplicaciones existentes](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
-- [3. Empathy maps](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
+- [1. Investigación de aplicaciones existentes](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
+- [2. Empathy maps](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
   - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#juan)
   - [Sofía](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#sof%C3%ADa)
-- [4. Personas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#personas)
+- [3. Personas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#personas)
   - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#juan-1)
   - [Sofía](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#sof%C3%ADa-1)
-- [5. Historias de usuario](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#historias-de-usuario)
+- [4. Historias de usuario](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#historias-de-usuario)
 
-
-# Insights y conclusiones
-a
 
 # Investigación de aplicaciones existentes
 Dados los insights y la validación de la utilidad de un banco de tiempo para la universidad de Los Andes, se realizó una investigación del estado de arte de la gran familia de aplicaciones actuales que manejan transacciones sin dinero; el “valor” intercambiado puede ser tiempo, alimentos, objetos, capacidad de préstamo, favores o simplemente una transferencia gratuita. Esta investigación fue registrada en un documento de word que se encuentra a continuación:
