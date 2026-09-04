@@ -5,7 +5,7 @@ Para esta segunda fase, nos concentramos en el proceso de definir y concretar lo
 
 - [1. Insights y conclusiones]()
 - [2. Empathy maps]()
-  - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-%28Define%29/_edit#juan)
+  - [Juan]()
   - [Sofía](url)
 - [3. Personas]()
   - [Juan]()
@@ -18,10 +18,10 @@ Para esta segunda fase, nos concentramos en el proceso de definir y concretar lo
 # Empathy maps
 
 ## Juan
-<img width="2000" height="1545" alt="EmpathyMapJuan2" src="https://github.com/user-attachments/assets/f42863a5-c07f-4a16-8378-0415a67d2e23" />
+<img width="2000" height="1145" alt="EmpathyMapJuan2" src="https://github.com/user-attachments/assets/f42863a5-c07f-4a16-8378-0415a67d2e23" />
 
 ## Sofía
-<img width="2000" height="1545" alt="EmpathyMapSofia2" src="https://github.com/user-attachments/assets/bfaf0c8b-d036-4dfa-921e-ac6592f957ac" />
+<img width="2000" height="1145" alt="EmpathyMapSofia2" src="https://github.com/user-attachments/assets/bfaf0c8b-d036-4dfa-921e-ac6592f957ac" />
 
 
 # Personas
