@@ -3,17 +3,15 @@
 Para esta primera fase, nos concentramos en el proceso de empatizar y validar la forma en que la comunidad uniandina pide y ofrece ayuda.
 
 # Table of Contents
-
-* [[1. Definición del problema](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-(Empathize)#1-definici%C3%B3n-del-problema)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29#1-definici%C3%B3n-del-problema)
-* [[2. Registro fotográfico](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#2-registro-fotogr%C3%A1fico)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#2-registro-fotogr%C3%A1fico)
-* [[3. Encuesta](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#3-encuesta)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#3-encuesta)
-
-  * [[Caracterización](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#caracterizaci%C3%B3n)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#caracterizaci%C3%B3n)
-  * [[¿Cómo pides ayuda?](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-pides-ayuda)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-pides-ayuda)
-  * [[¿Cómo ofreces ayuda?](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-ofreces-ayuda)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-ofreces-ayuda)
-  * [[Preguntas adicionales](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#preguntas-adicionales)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#preguntas-adicionales)
-  * [[Bancos de tiempo](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#bancos-de-tiempo)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#bancos-de-tiempo)
-* [[4. Entrevistas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#4-entrevistas)](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#4-entrevistas)
+* [1. Definición del problema](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-(Empathize)#1-definici%C3%B3n-del-problema)
+* [2. Registro fotográfico](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#2-registro-fotogr%C3%A1fico)
+* [3. Encuesta](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#3-encuesta)
+  * [Caracterización](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#caracterizaci%C3%B3n)
+  * [¿Cómo pides ayuda?](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-pides-ayuda)
+  * [¿Cómo ofreces ayuda?](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-ofreces-ayuda)
+  * [Preguntas adicionales](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#preguntas-adicionales)
+  * [Bancos de tiempo](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#bancos-de-tiempo)
+* [4. Entrevistas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#4-entrevistas)
 
 # 1. Definición del problema
 
