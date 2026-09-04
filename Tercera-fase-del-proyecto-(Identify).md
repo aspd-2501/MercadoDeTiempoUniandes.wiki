@@ -10,7 +10,6 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 - [4. Diagrama de clases]()
 
 # Requerimientos funcionales
-# Requerimientos Funcionales
 
 ## MIEMBROS
 
