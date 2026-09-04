@@ -5,14 +5,47 @@ Para esta primera fase, nos concentramos en el proceso de empatizar y validar la
 # Table of Contents
 
 * [1. Definición del problema](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-(Empathize)#1-definici%C3%B3n-del-problema)
-* [2. Registro fotográfico]()
-  * [subseccion]()
-* [3. Encuesta]()
-* [4. Entrevistas]()
+* [2. Registro fotográfico](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#2-registro-fotogr%C3%A1fico)
+* [3. Encuesta](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#3-encuesta)
+  * [Caracterización](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#caracterizaci%C3%B3n)
+  * [¿Cómo pides ayuda?](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-pides-ayuda)
+  * [¿Cómo ofreces ayuda?](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#c%C3%B3mo-ofreces-ayuda)
+  * [Preguntas adicionales](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#preguntas-adicionales)
+  * [Bancos de tiempo](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#bancos-de-tiempo)
+* [4. Entrevistas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-%28Empathize%29/_edit#4-entrevistas)
 
 # 1. Definición del problema
+El Mercado de Tiempo Uniandes es una iniciativa de innovación social y diseño de servicios
+que parte de las ideas postuladas en varios proyectos realizados para la clase ‘Estudio Cuatro:
+Iniciativas Positivas Sociales’ del pregrado de Diseño de la Universidad de los Andes. Se
+concibe como un Mercado de Tiempo una estructura de colaboración comunitaria en la
+cual los miembros de dicha comunidad intercambian, multilateralmente, ayudas y servicios
+a cambio de una unidad temporal: en este caso, la hora. La iniciativa propone aprovechar
+el capital social de la comunidad uniandina, que con más de 20,000 integrantes engloba una
+gran riqueza de habilidades, saberes, redes y necesidades muy diversas, que suelen restringirse
+a círculos cercanos, grupos y perfiles en redes sociales, recomendaciones personales o redes
+de confianza ya constituidas.
+
+Este proyecto, desarrollado multidisciplinarmente entre Diseño e Ingeniería de Sistemas
+y Computación, pretende proveer a la universidad un portal por medio del cual solicitar
+y ofrecer ayuda sea un ejercicio sencillo, seguro y reconocido, de modo que la comunidad
+universitaria pueda aprovechar más fácilmente su propio capital social en una plataforma
+unificada. Desde la perspectiva de sistemas, surge la necesidad de desarrollar un entorno
+digital que facilite la nueva práctica cultura del Mercado de tiempo. Esta debe tener en
+cuenta la transaccionalidad que un mercado de tiempo requiere, así como los requerimientos
+funcionales y atributos de calidad necesarios para hacer de esta una experiencia de usuario
+atractiva, fácilmente usable, y gratificante, sin alejarse de la misión social de la misma.
+
+La elaboración de la plataforma y su diseño final se verán respaldados por un riguroso
+proceso investigación del territorio universitario y su comunidad en colaboración con el proyecto
+de diseño, el cual incluirá herramientas de investigación como encuestas, entrevistas,
+empathy maps, personas y mapas de experiencia. A partir de esta investigación se determinarán
+las características de la plataforma de modo que sea desarrollada con la comunidad
+real en el centro del diseño. El alcance durante el periodo semestral 2026-2 se propone lograr
+un MVP (Minimum Viable Product) del Mercado de Tiempo Uniandes.
 
 # 2. Registro fotográfico
+<img width="1100" height="653" alt="Portales de Ayuda Uniandes" src="https://github.com/user-attachments/assets/a50922fa-d0f0-4b57-8c55-6c81f3cdc886" />
 
 [Miro del registro fotográfico](https://miro.com/app/board/uXjVHx9EEk0=/)
 
@@ -144,7 +177,22 @@ Las preguntas se dividieron en cinco secciones: caracterización, ¿Cómo pides 
   - [ ] Otros (especificar cuales) 
 
 ## Preguntas adicionales 
-¿Te interesaría ayudarnos con una entrevista personal sobre este tema? (Dejar correo si sí)
+- ¿Sientes que uniandes es una comunidad solidaria?
+  - [ ] Si
+  - [ ] No
+- ¿Te gustaría contarnos alguna historia que consideres que te ha marcado en la cuál haz ayudado a alguien o alguien te ha ayudado?
+- ¿Quién es la persona más solidaria que conoces? No es necesario que especifiques el nombre, si es posible podrías dar una pequeña descripción (Que relación tienes con esta persona y qué hace que la consideres solidaria)
+- ¿Te interesaría ayudarnos con una entrevista personal sobre este tema?, si sí por favor danos tu correo.
 
-## Conocimiento e interés sobre los bancos de tiempo
+## Bancos de tiempo
+- ¿Sabes qué es un banco de tiempo?
+  - [ ] Si
+  - [ ] No
+- Un banco de tiempo es “una estrategia para fomentar y coordinar el trabajo comunitario e intercambio de servicios, utilizando el tiempo a modo de moneda en lugar de dinero.Los usuarios de un banco de tiempo ofrecen labores por unidades temporales (1 hora, 2 horas, etc), y el tiempo que se presta un servicio a otro usuario se agrega a su cuenta como saldo a favor. Este saldo puede entonces utilizarse para solicitar ayudas de otros usuarios, efectivamente pagando trabajo con tiempo y obteniendo tiempo con trabajo. ”. A partir de esta definición ¿te llamaría la atención participar en uno para la comunidad uniandina?
+  - [ ] Si
+  - [ ] No
+
 # 4. Entrevistas
+Se realizaron 4 entrevistas.
+
+https://uniandes-my.sharepoint.com/:f:/r/personal/t_bedoya_uniandes_edu_co/Documents/Universidad/Proyecto%20Banco%20de%20Tiempo/Fase%20de%20Investigaci%C3%B3n/[Entrevistas](https://uniandes-my.sharepoint.com/:f:/r/personal/t_bedoya_uniandes_edu_co/Documents/Universidad/Proyecto%20Banco%20de%20Tiempo/Fase%20de%20Investigaci%C3%B3n/Entrevistas?d=wba8654394b0d49b891d6821b661b12da&csf=1&web=1&e=R5YXXM)?d=wba8654394b0d49b891d6821b661b12da&csf=1&web=1&e=R5YXXM
