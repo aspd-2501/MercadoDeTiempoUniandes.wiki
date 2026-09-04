@@ -19,7 +19,7 @@ a
 
 # Investigación de aplicaciones existentes
 Dados los insights y la validación de la utilidad de un banco de tiempo para la universidad de Los Andes, se realizó una investigación del estado de arte de la gran familia de aplicaciones actuales que manejan transacciones sin dinero; el “valor” intercambiado puede ser tiempo, alimentos, objetos, capacidad de préstamo, favores o simplemente una transferencia gratuita. Esta investigación fue registrada en un documento de word que se encuentra a continuación:
-- [Investigación de aplicaciones](my.sharepoint.com/:w:/r/personal/t_bedoya_uniandes_edu_co/Documents/Universidad/Proyecto%20Banco%20de%20Tiempo/InvestigacionAplicacionesBorrador.docx?d=wc8754e208bd0425cb571dc04ef60910f&csf=1&web=1&e=aeg08k)
+- [Investigación de aplicaciones](https://uniandes-my.sharepoint.com/:w:/r/personal/t_bedoya_uniandes_edu_co/Documents/Universidad/Proyecto%20Banco%20de%20Tiempo/InvestigacionAplicacionesBorrador.docx?d=wc8754e208bd0425cb571dc04ef60910f&csf=1&web=1&e=aeg08k)
 
 # Empathy maps
 
