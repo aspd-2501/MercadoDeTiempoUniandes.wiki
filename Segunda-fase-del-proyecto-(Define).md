@@ -4,16 +4,22 @@ Para esta segunda fase, nos concentramos en el proceso de definir y concretar lo
 # Table of Contents
 
 - [1. Insights y conclusiones](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#insights-y-conclusiones)
-- [2. Empathy maps](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
+- [2. Investigación de aplicaciones existentes](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
+- [3. Empathy maps](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#empathy-maps)
   - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#juan)
   - [Sofía](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#sof%C3%ADa)
-- [3. Personas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#personas)
+- [4. Personas](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#personas)
   - [Juan](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#juan-1)
   - [Sofía](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#sof%C3%ADa-1)
-- [4. Historias de usuario](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#historias-de-usuario)
+- [5. Historias de usuario](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define)#historias-de-usuario)
 
 
 # Insights y conclusiones
+a
+
+# Investigación de aplicaciones existentes
+Dados los insights y la validación de la utilidad de un banco de tiempo para la universidad de Los Andes, se realizó una investigación del estado de arte de la gran familia de aplicaciones actuales que manejan transacciones sin dinero; el “valor” intercambiado puede ser tiempo, alimentos, objetos, capacidad de préstamo, favores o simplemente una transferencia gratuita. Esta investigación fue registrada en un documento de word que se encuentra a continuación:
+- [Investigación de aplicaciones](my.sharepoint.com/:w:/r/personal/t_bedoya_uniandes_edu_co/Documents/Universidad/Proyecto%20Banco%20de%20Tiempo/InvestigacionAplicacionesBorrador.docx?d=wc8754e208bd0425cb571dc04ef60910f&csf=1&web=1&e=aeg08k)
 
 # Empathy maps
 
