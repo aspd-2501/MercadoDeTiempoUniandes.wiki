@@ -1,13 +1,13 @@
 Para este proyecto se van a desarrollar seis fases: 
-- Primera fase:
+- Primera fase: Empathize
   - [Página primera fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Primera-fase-del-proyecto-(Empathize))
-- Segunda fase:
+- Segunda fase: Define
   - [Página segunda fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Segunda-fase-del-proyecto-(Define))
-- Tercera fase:
-  - [Página tercera fase]()
-- Cuarta fase:
-  - [Página cuarta fase]()
-- Quinta fase:
-  - [Página quinta fase]()
-- Sexta fase:
-  - [Página sexta fase]()
+- Tercera fase: Identify
+  - [Página tercera fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Tercera-fase-del-proyecto-(Identify))
+- Cuarta fase: Prototype
+  - [Página cuarta fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Cuarta-fase-del-proyecto-(Prototype))
+- Quinta fase: Implementation
+  - [Página quinta fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Quinta-fase-del-proyecto-(Implementaci%C3%B3n))
+- Sexta fase: Test
+  - [Página sexta fase](https://github.com/aspd-2501/MercadoDeTiempoUniandes/wiki/Sexta-fase-del-proyecto-(Test))
