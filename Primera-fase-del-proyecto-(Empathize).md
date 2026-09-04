@@ -48,14 +48,14 @@ un MVP (Minimum Viable Product) del Mercado de Tiempo Uniandes.
 
 <img width="1100" height="653" alt="Portales de Ayuda Uniandes" src="https://github.com/user-attachments/assets/a50922fa-d0f0-4b57-8c55-6c81f3cdc886" />
 
-[[Miro del registro fotográfico](https://miro.com/app/board/uXjVHx9EEk0=/)](https://miro.com/app/board/uXjVHx9EEk0=/)
+[Miro del registro fotográfico](https://miro.com/app/board/uXjVHx9EEk0=/)
 
 # 3. Encuesta
 
 Para esta fase se realizó una encuesta con el objetivo de analizar el capital social y las redes de apoyo en Uniandes.
 
-* [[Encuesta para responder](https://forms.cloud.microsoft/r/X2wqJAGdGq?origin=lprLink)](https://forms.cloud.microsoft/r/X2wqJAGdGq?origin=lprLink)
-* [[Ver las preguntas y los resultados](https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=fAS9-kj_KkmLu4-Yufucys02eFIGj-ROrs8Z1HeoE0BUMFozWlFMOUJaRVJLM0kzVldQNjhKOUpZUC4u&Token=0f89a9eec71546819a5316b790b969a2)](https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=fAS9-kj_KkmLu4-Yufucys02eFIGj-ROrs8Z1HeoE0BUMFozWlFMOUJaRVJLM0kzVldQNjhKOUpZUC4u&Token=0f89a9eec71546819a5316b790b969a2)
+* [Encuesta para responder](https://forms.cloud.microsoft/r/X2wqJAGdGq?origin=lprLink)
+* [Ver las preguntas y los resultados](https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=fAS9-kj_KkmLu4-Yufucys02eFIGj-ROrs8Z1HeoE0BUMFozWlFMOUJaRVJLM0kzVldQNjhKOUpZUC4u&Token=0f89a9eec71546819a5316b790b969a2)
 
 Las preguntas se dividieron en cinco secciones: caracterización, ¿cómo pides ayuda?, ¿cómo ofreces ayuda?, preguntas adicionales y conocimiento e interés sobre los bancos de tiempo.
 
