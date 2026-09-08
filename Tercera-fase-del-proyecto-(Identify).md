@@ -11,131 +11,55 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 
 # Requerimientos funcionales
 
-## MIEMBROS
-
-### Registro y perfil
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-001 | HU-01 | El sistema debe permitir que un usuario se registre en el Banco de Tiempo. |
-| RF-002 | HU-02 | El sistema debe permitir que un usuario verifique su identidad mediante su cuenta institucional de Uniandes. |
-| RF-003 | HU-03 | El sistema debe permitir que un usuario cree, complete y actualice su perfil, incluyendo información sobre sus habilidades e intereses. |
-| RF-004 | HU-04 | El sistema debe permitir que un usuario cambie su estado de actividad para controlar si aparece o no disponible ante otros usuarios. |
-
-### Manejo de servicios ofrecidos
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-005 | HU-05 | El sistema debe permitir que un usuario añada servicios al catálogo de servicios ofrecidos en su perfil. |
-| RF-006 | HU-06 | El sistema debe permitir que un usuario asocie una o más categorías de servicio permitidas a cada servicio que ofrece. |
-| RF-007 | HU-07 | El sistema debe permitir que un usuario añada imágenes y una descripción detallada a las publicaciones de los servicios que ofrece. |
-| RF-008 | HU-08 | El sistema debe permitir que un usuario elimine servicios del catálogo de servicios de su perfil. |
-| RF-009 | HU-09 | El sistema debe permitir que un usuario oculte temporalmente un servicio de su catálogo y pueda volver a habilitarlo posteriormente. |
-
-### Publicación de Peticiones de Ayuda
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-010 | HU-10 | El sistema debe permitir que un usuario publique una petición de ayuda indicando el servicio que necesita. |
-| RF-011 | HU-11 | El sistema debe permitir asociar una o más categorías de servicio permitidas a una petición de ayuda. |
-| RF-012 | HU-12 | El sistema debe permitir que un usuario busque miembros que ofrezcan los servicios que necesita y les envíe solicitudes de ayuda. |
-
-### Búsqueda y consulta
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-013 | HU-13 | El sistema debe permitir buscar usuarios mediante palabras clave asociadas a los servicios que ofrecen. |
-| RF-014 | HU-14 | El sistema debe permitir buscar usuarios por nombre para consultar su perfil y establecer contacto con ellos. |
-| RF-015 | HU-15 | El sistema debe permitir filtrar las peticiones de ayuda publicadas en el feed mediante palabras clave. |
-
-### Comunicación y coordinación
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-016 | HU-16 | El sistema debe permitir que un usuario responda a una petición de ayuda publicada por otro usuario. |
-| RF-017 | HU-17 | El sistema debe permitir que un usuario acepte una solicitud directa de prestación de servicio recibida. |
-| RF-018 | HU-18 | El sistema debe proporcionar un medio de comunicación entre miembros dentro de la aplicación para coordinar intercambios. |
-| RF-019 | HU-19 | El sistema debe permitir que los usuarios involucrados en un intercambio acuerden y registren la fecha de prestación del servicio y la cantidad de horas correspondiente. |
-| RF-020 | HU-20 | El sistema debe expirar automáticamente una solicitud de ayuda que no haya sido aceptada dentro de un plazo de 3 días. |
-| RF-021 | HU-21 | El sistema debe permitir que las partes involucradas cancelen de común acuerdo un servicio previamente aceptado antes de su prestación. |
-
-### Transacciones e intercambio de horas
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-022 | HU-22 | El sistema debe permitir que un usuario utilice las horas o créditos disponibles en su saldo para recibir servicios. |
-| RF-023 | HU-23 | El sistema debe permitir que las partes involucradas confirmen que un servicio acordado fue efectivamente prestado. |
-| RF-024 | HU-24 | El sistema debe transferir las horas previamente acordadas desde la cuenta del receptor del servicio hacia la cuenta del prestador una vez confirmada la prestación del servicio. |
-| RF-025 | HU-25 | El sistema debe generar los datos de la transacción a partir de la información previamente registrada en el acuerdo de servicio. |
-| RF-026 | HU-26 | El sistema debe permitir que un usuario transfiera voluntariamente horas o créditos a otro miembro en forma de donación. |
-
-### Actividades grupales
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-027 | HU-27 | El sistema debe permitir crear acuerdos de servicio que involucren una relación de uno a muchos o de muchos a uno. |
-| RF-028 | HU-28 | El sistema debe permitir asignar créditos a miembros por actividades realizadas en beneficio de la comunidad, incluso cuando no exista un receptor individual del servicio. |
-| RF-029 | HU-29 | El sistema debe permitir que los usuarios participen en eventos y actividades grupales utilizando créditos de tiempo cuando corresponda. |
-
-### Saldo e historial
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-030 | HU-30 | El sistema debe permitir que cada usuario consulte su saldo actual de horas o créditos. |
-| RF-031 | HU-31 | El sistema debe permitir que cada usuario consulte su historial de movimientos, incluyendo los servicios prestados, recibidos, créditos obtenidos y transferencias realizadas. |
-
-### Notificaciones
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-032 | HU-32 | El sistema debe permitir que un usuario configure notificaciones relacionadas con peticiones de ayuda que coincidan con sus habilidades o servicios ofrecidos. |
-| RF-033 | HU-33 | El sistema debe notificar a un usuario cuando reciba una solicitud directa de ayuda de otro miembro. |
-| RF-034 | HU-34 | El sistema debe notificar al autor de una petición de ayuda cuando otro usuario manifieste su intención de prestarle el servicio solicitado. |
-| RF-035 | HU-35 | El sistema debe notificar al solicitante cuando otro usuario acepte una solicitud directa de ayuda. |
-| RF-036 | HU-36 | El sistema debe notificar al usuario cuando una solicitud de ayuda realizada por él expire. |
-
-### Comunidad y grupos
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-037 | HU-37 | El sistema debe permitir que un usuario bloquee o reporte a otro miembro por comportamiento inapropiado y debe remitir el caso para revisión administrativa. |
-
-### Posts
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-038 | HU-38 | El sistema debe permitir crear publicaciones conjuntas asociadas a dos o más usuarios que hayan participado en una actividad compartida. |
-| RF-039 | HU-39 | El sistema debe permitir que, dentro de una publicación conjunta, un usuario otorgue un reconocimiento a otro participante de la publicación. |
-| RF-040 | HU-40 | El sistema debe permitir que los usuarios den "like" a las publicaciones de otros miembros. |
-| RF-041 | HU-41 | El sistema debe mostrar la cantidad de "likes" recibidos por una publicación. |
-
-### Sobre Miembros Jurídicos
-
-Actualmente no se han definido historias de usuario asociadas a esta categoría.
-
----
-
-## MODERADORES
-
-### Contenido y moderación
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-042 | HU-42 | El sistema debe permitir que un administrador consulte el contenido publicado por los miembros de la comunidad. |
-| RF-043 | HU-43 | El sistema debe permitir que un administrador modifique o elimine contenido publicado cuando sea necesario, incluyendo contenido considerado inapropiado. |
-
-### Intercambios, horas y créditos
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-044 | HU-44 | El sistema debe permitir que un administrador consulte y gestione incidencias relacionadas con intercambios entre miembros. |
-
-### Supervisión y safeguarding
-
-| ID | HU asociada | Requerimiento funcional |
-|---|---:|---|
-| RF-045 | HU-45 | El sistema debe permitir que un administrador consulte los saldos de horas o créditos de los miembros del Banco de Tiempo. |
-| RF-046 | HU-46 | El sistema debe permitir que un administrador establezca y gestione un canal de comunicación con las partes involucradas en un caso reportado. |
+| ID | Historia de origen | Categoría | Actor | Requerimiento funcional |
+| --- | --- | --- | --- | --- |
+| RF-001 | HU-01 | Registro y perfil | Miembro | El sistema debe permitir el registro de nuevos miembros en el Banco de Tiempo. |
+| RF-002 | HU-02 | Registro y perfil | Miembro | El sistema debe permitir la identificación verificable de los miembros mediante su cuenta Uniandes. |
+| RF-003 | HU-03 | Registro y perfil | Miembro | El sistema debe permitir a los miembros crear y completar su perfil con sus habilidades e intereses. |
+| RF-004 | HU-04 | Registro y perfil | Miembro | El sistema debe permitir a los miembros cambiar su estado de actividad para aparecer o dejar de aparecer ante otros miembros. |
+| RF-005 | HU-05 | Manejo de servicios ofrecidos | Miembro | El sistema debe permitir a los miembros añadir servicios al catálogo de su perfil para que puedan ser encontrados por personas que necesitan esos servicios. |
+| RF-006 | HU-06 | Manejo de servicios ofrecidos | Miembro | El sistema debe permitir asociar a los servicios ofrecidos las categorías de servicio permitidas en el Banco de Tiempo. |
+| RF-007 | HU-07 | Manejo de servicios ofrecidos | Miembro | El sistema debe permitir añadir imágenes y una descripción detallada a las publicaciones de servicios ofrecidos. |
+| RF-008 | HU-08 | Manejo de servicios ofrecidos | Miembro | El sistema debe permitir remover servicios del catálogo del perfil para que dejen de estar disponibles en las búsquedas. |
+| RF-009 | HU-09 | Manejo de servicios ofrecidos | Miembro | El sistema debe permitir ocultar servicios del catálogo para que no sean visibles a otros miembros y puedan volver a ofrecerse posteriormente. |
+| RF-010 | HU-10 | Publicación de Peticiones de Ayuda | Miembro | El sistema debe permitir publicar posts de ayuda que indiquen el servicio requerido y sean visibles para otros miembros. |
+| RF-011 | HU-11 | Publicación de Peticiones de Ayuda | Miembro | El sistema debe permitir asociar las categorías de servicio permitidas a un post de ayuda para facilitar su aparición ante miembros que ofrecen esos tipos de servicios. |
+| RF-012 | HU-12 | Publicación de Peticiones de Ayuda | Miembro | El sistema debe permitir buscar miembros que ofrecen las ayudas o servicios requeridos y enviarles solicitudes de ayuda. |
+| RF-013 | HU-13 | Búsqueda y consulta | Miembro | El sistema debe permitir buscar miembros mediante palabras clave de los servicios que ofrecen para facilitar el envío de solicitudes de ayuda directas. |
+| RF-014 | HU-14 | Búsqueda y consulta | Miembro | El sistema debe permitir buscar miembros por su nombre para contactarlos directamente y acordar la prestación de un servicio. |
+| RF-015 | HU-15 | Búsqueda y consulta | Miembro | El sistema debe permitir filtrar por palabras clave los posts de ayuda que aparecen en el feed. |
+| RF-016 | HU-16 | Comunicación y coordinación | Miembro | El sistema debe permitir responder a un post de ayuda para coordinar la prestación del servicio con quien solicitó la ayuda. |
+| RF-017 | HU-17 | Comunicación y coordinación | Miembro | El sistema debe permitir aceptar una solicitud de ayuda recibida para establecer contacto con la persona que la realizó. |
+| RF-018 | HU-18 | Comunicación y coordinación | Miembro | El sistema debe proporcionar un medio de comunicación dentro de la aplicación para que los miembros coordinen los detalles de sus intercambios. |
+| RF-019 | HU-19 | Comunicación y coordinación | Miembro | El sistema debe permitir acordar entre miembros la fecha de prestación de un servicio y la cantidad de horas que valdrá, y utilizar lo acordado para facilitar el intercambio automático de horas una vez prestado el servicio. |
+| RF-020 | HU-20 | Comunicación y coordinación | Miembro | El sistema debe expirar las solicitudes de ayuda que no hayan sido aceptadas en un plazo de 3 días. |
+| RF-021 | HU-21 | Comunicación y coordinación | Miembro | El sistema debe permitir que los miembros acuerden el retiro de un acuerdo de servicio cuando quien aceptó prestarlo ya no pueda hacerlo. |
+| RF-022 | HU-22 | Transacciones e intercambio de horas | Miembro | El sistema debe permitir utilizar las horas o créditos acumulados para recibir un servicio. |
+| RF-023 | HU-23 | Transacciones e intercambio de horas | Miembro | El sistema debe permitir que tanto quien ofrece como quien pide ayuda confirme que el servicio acordado fue prestado. |
+| RF-024 | HU-24 | Transacciones e intercambio de horas | Miembro | El sistema debe transferir de la cuenta de quien recibe el servicio a la del prestador las horas previamente acordadas, al confirmarse la debida prestación del servicio. |
+| RF-025 | HU-25 | Transacciones e intercambio de horas | Miembro | El sistema debe extraer los datos de una transacción directamente del acuerdo de servicio para evitar su introducción nuevamente. |
+| RF-026 | HU-26 | Transacciones e intercambio de horas | Miembro | El sistema debe permitir donar horas o créditos a otro miembro elegido por quien realiza la donación. |
+| RF-027 | HU-27 | Actividades grupales | Miembro | El sistema debe permitir crear acuerdos de servicio de uno a muchos o de muchos a uno para realizar intercambios que involucren a varias personas. |
+| RF-028 | HU-28 | Actividades grupales | Miembro | El sistema debe permitir recibir créditos por actividades realizadas para la comunidad, incluso cuando no exista un receptor individual. |
+| RF-029 | HU-29 | Actividades grupales | Miembro | El sistema debe permitir participar en eventos y actividades grupales utilizando créditos de tiempo. |
+| RF-030 | HU-30 | Saldo e historial | Miembro | El sistema debe permitir consultar el saldo de horas disponibles. |
+| RF-031 | HU-31 | Saldo e historial | Miembro | El sistema debe permitir consultar el historial de movimientos e intercambios, incluyendo las ayudas prestadas y recibidas. |
+| RF-032 | HU-32 | Saldo e historial | Miembro | El sistema debe permitir consultar los acuerdos de servicio pendientes. |
+| RF-033 | HU-33 | Notificaciones | Miembro | El sistema debe permitir configurar notificaciones sobre la aparición de posts de ayuda que se ajusten a las habilidades del miembro. |
+| RF-034 | HU-34 | Notificaciones | Miembro | El sistema debe notificar al miembro cuando otro miembro le envíe una solicitud de ayuda. |
+| RF-035 | HU-35 | Notificaciones | Miembro | El sistema debe notificar a quien publicó un post de ayuda cuando otra persona acceda a ayudarle por medio de dicho post. |
+| RF-036 | HU-36 | Notificaciones | Miembro | El sistema debe notificar al miembro cuando otra persona acepte una solicitud de ayuda que haya realizado. |
+| RF-037 | HU-37 | Notificaciones | Miembro | El sistema debe notificar al miembro cuando expire una solicitud de ayuda que haya realizado. |
+| RF-038 | HU-38 | Comunidad y grupos | Miembro | El sistema debe permitir bloquear o reportar a otro miembro por comportamiento inapropiado, de manera que los casos reportados puedan ser gestionados por un moderador. |
+| RF-039 | HU-39 | Posts | Miembro | El sistema debe permitir crear posts conjuntos sobre actividades realizadas con otros miembros para compartir públicamente experiencias positivas. |
+| RF-040 | HU-40 | Posts | Miembro | El sistema debe permitir asignar un reconocimiento a otro miembro participante al crear un post conjunto. |
+| RF-041 | HU-41 | Posts | Miembro | El sistema debe permitir dar like a los posts de otros miembros. |
+| RF-042 | HU-42 | Posts | Miembro | El sistema debe permitir consultar la cantidad de likes recibidos por un post en el que participa el miembro. |
+| RF-043 | HU-43 | Contenido y moderación | Moderador | El sistema debe permitir consultar el contenido publicado para supervisar el buen funcionamiento de la comunidad. |
+| RF-044 | HU-44 | Contenido y moderación | Moderador | El sistema debe permitir modificar o eliminar contenido publicado, incluyendo publicaciones inapropiadas, cuando sea necesario. |
+| RF-045 | HU-45 | Intercambios, horas y créditos | Moderador | El sistema debe permitir gestionar incidencias relacionadas con los intercambios para facilitar su resolución. |
+| RF-046 | HU-46 | Supervisión y safeguarding | Moderador | El sistema debe permitir consultar los balances de los miembros para supervisar el funcionamiento del Banco de Tiempo. |
+| RF-047 | HU-47 | Supervisión y safeguarding | Moderador | El sistema debe permitir establecer un canal de comunicación con las partes involucradas en un caso reportado para gestionarlo mediante el diálogo. |
 
 # Escenarios funcionales
 
