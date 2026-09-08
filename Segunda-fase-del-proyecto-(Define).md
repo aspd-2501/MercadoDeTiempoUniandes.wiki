@@ -69,7 +69,7 @@ Dados los insights y la validación de la utilidad de un banco de tiempo para la
 
 12. Como miembro, quiero buscar personas que ofrecen las ayudas o servicios que necesito para enviarles solicitudes de ayuda con facilidad.
 
-## Búsqueda y consulta
+### Búsqueda y consulta
 
 13. Como miembro, quiero encontrar a otros miembros por palabras clave de los servicios que ofrecen, de modo que pueda hacerles una solicitud de ayuda directa.
 
