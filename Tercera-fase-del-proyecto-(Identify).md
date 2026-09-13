@@ -61,6 +61,56 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 
 # Escenarios de calidad
 
+# Quality Scenarios
+
+1.  
+| Scenario Name | Fast search response under load |  
+|---------------|---------------------------------|  
+| Quality attributes | |  
+| App status and context |  |  
+| Changes in context |  |  
+| Systemic reaction |  |   
+
+2.  
+| Scenario Name | Fast search response under load |  
+|---------------|---------------------------------|  
+| Quality attributes | |  
+| App status and context |  |  
+| Changes in context |  |  
+| Systemic reaction |  |   
+
+3.
+| Scenario Name | Fast search response under load |  
+|---------------|---------------------------------|  
+| Quality attributes | |  
+| App status and context |  |  
+| Changes in context |  |  
+| Systemic reaction |  |   
+
+4.  
+| Scenario Name | Fast search response under load |  
+|---------------|---------------------------------|  
+| Quality attributes | |  
+| App status and context |  |  
+| Changes in context |  |  
+| Systemic reaction |  |   
+
+5.  
+| Scenario Name | Fast search response under load |  
+|---------------|---------------------------------|  
+| Quality attributes | |  
+| App status and context |  |  
+| Changes in context |  |  
+| Systemic reaction |  |   
+
+6.  
+| Scenario Name | Fast search response under load |  
+|---------------|---------------------------------|  
+| Quality attributes | |  
+| App status and context |  |  
+| Changes in context |  |  
+| Systemic reaction |  |   
+
 # Diagrama de clases
 
 
