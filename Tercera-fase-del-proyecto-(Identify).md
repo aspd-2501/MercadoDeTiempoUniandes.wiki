@@ -78,11 +78,11 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 | Reacción del sistema |  |     
 
 3.
-| Nombre | Apertura desde la aplicación web desde un teléfono |  
+| Nombre | Adaptación de UI a tamaño de pantalla |  
 |---------------|---------------------------------|  
 | Atributos de Calidad | Usabilidad, portabilidad |  
 | Estado de la app y Contexto | Un miembro ingresa a la app desde el navegador de su computador |  
-| Cambios en Contexto |  |  
+| Cambios en Contexto | El usuario cambia el tamaño de la pestaña en la que tiene abierta la aplicación, reduciendo su tamaño a la mitad.  |  
 | Reacción del sistema |  |    
 
 4.  
