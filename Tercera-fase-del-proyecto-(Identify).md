@@ -4,10 +4,8 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 # Table of Contents
 
 - [1. Requerimientos funcionales]()
-- [2. Escenarios funcionales]()
-  - [Caracterización]()
-- [3. Escenarios de calidad]()
-- [4. Diagrama de clases]()
+- [2. Escenarios de calidad]()
+- [3. Diagrama de clases]()
 
 # Requerimientos funcionales
 
@@ -60,8 +58,6 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 | RF-045 | HU-45 | Intercambios, horas y créditos | Moderador | El sistema debe permitir gestionar incidencias relacionadas con los intercambios para facilitar su resolución. |
 | RF-046 | HU-46 | Supervisión y safeguarding | Moderador | El sistema debe permitir consultar los balances de los miembros para supervisar el funcionamiento del Banco de Tiempo. |
 | RF-047 | HU-47 | Supervisión y safeguarding | Moderador | El sistema debe permitir establecer un canal de comunicación con las partes involucradas en un caso reportado para gestionarlo mediante el diálogo. |
-
-# Escenarios funcionales
 
 # Escenarios de calidad
 
