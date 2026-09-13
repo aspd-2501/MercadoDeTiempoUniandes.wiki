@@ -61,55 +61,54 @@ Para esta tercera fase nos concentramos en identificar los requerimientos de la 
 
 # Escenarios de calidad
 
-# Quality Scenarios
-
 1.  
-| Scenario Name | Fast search response under load |  
+| Nombre | Carga rápida del feed bajo mucha actividad|  
 |---------------|---------------------------------|  
-| Quality attributes | |  
-| App status and context |  |  
-| Changes in context |  |  
-| Systemic reaction |  |   
+| Atributos de Calidad |Rendimiento, escalabilidad, responsiveness |  
+| Estado de la app y Contexto | Un miembro entra a su feed para explorar los posts de ayuda actuales mientras otros cientos de usuarios están también activos. |  
+| Cambios en Contexto | El backend llega a un pico de actividad de 1000+ usuarios concurrentes. |  
+| Reacción del sistema |  |   
 
 2.  
-| Scenario Name | Fast search response under load |  
+| Nombre | Respuesta a post de ayuda con conexión inconsistente |  
 |---------------|---------------------------------|  
-| Quality attributes | |  
-| App status and context |  |  
-| Changes in context |  |  
-| Systemic reaction |  |   
+| Atributos de Calidad | Fiabilidad |  
+| Estado de la app y Contexto | Un miembro ve un post de ayuda en su feed y lo responde para tomar uno de sus cupos (sea de petición o de servicio) mientras la app funciona con normalidad. |  
+| Cambios en Contexto | Poco antes de poder responder al post, la conexión a internet del usuario se pierde. |  
+| Reacción del sistema |  |     
 
 3.
-| Scenario Name | Fast search response under load |  
+| Nombre | Apertura desde la aplicación web desde un teléfono |  
 |---------------|---------------------------------|  
-| Quality attributes | |  
-| App status and context |  |  
-| Changes in context |  |  
-| Systemic reaction |  |   
+| Atributos de Calidad | Usabilidad, portabilidad |  
+| Estado de la app y Contexto | Un miembro ingresa a la app desde el navegador de su computador |  
+| Cambios en Contexto |  |  
+| Reacción del sistema |  |    
 
 4.  
-| Scenario Name | Fast search response under load |  
+| Nombre | |  
 |---------------|---------------------------------|  
-| Quality attributes | |  
-| App status and context |  |  
-| Changes in context |  |  
-| Systemic reaction |  |   
+| Atributos de Calidad | |  
+| Estado de la app y Contexto |  |  
+| Cambios en Contexto |  |  
+| Reacción del sistema |  |     
 
 5.  
-| Scenario Name | Fast search response under load |  
+| Nombre | |  
 |---------------|---------------------------------|  
-| Quality attributes | |  
-| App status and context |  |  
-| Changes in context |  |  
-| Systemic reaction |  |   
+| Atributos de Calidad | |  
+| Estado de la app y Contexto |  |  
+| Cambios en Contexto |  |  
+| Reacción del sistema |  |     
 
 6.  
-| Scenario Name | Fast search response under load |  
+| Nombre | |  
 |---------------|---------------------------------|  
-| Quality attributes | |  
-| App status and context |  |  
-| Changes in context |  |  
-| Systemic reaction |  |   
+| Atributos de Calidad | |  
+| Estado de la app y Contexto |  |  
+| Cambios en Contexto |  |  
+| Reacción del sistema |  |   
+
 
 # Diagrama de clases
 
